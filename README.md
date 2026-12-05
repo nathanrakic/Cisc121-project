@@ -39,7 +39,7 @@ graph TD
 4. Open the provided `localhost` or `127.0.0.1` link in your web browser.
 
 ## Render Link
-[Insert your live Render link here once the build is successful]
+https://cisc121-project-o942.onrender.com
 
 ## Testing
 * **Typical Case:** Adding a submission with time `10:30` correctly placed it in the middle of the existing queue, and the simulation steps successfully printed the chunk merges.
@@ -48,5 +48,5 @@ graph TD
 * **Edge Case 3 (Duplicate Times):** Tested two `09:15` submissions. Merge sort correctly handled them without errors, preserving them adjacent to one another.
 
 ## Author & AI Acknowledgment
-* **Author:** [Type Your Name Here]
-* **AI Use:** Used AI (Level 4) as a thought partner to structure the Gradio UI layout, draft the custom out-of-place Merge Sort implementation, troubleshoot deployment errors on Render, and format the Markdown README template.
+* **Author:** Nathan Rakic
+* **AI Use:** Used AI (Level 4) used to generate and help build code, and help with steps to complete assigment
